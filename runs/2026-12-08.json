@@ -1,13 +1,13 @@
 {
- "started_at": "2026-12-08T00:22:20.580096Z",
- "finished_at": "2026-12-08T00:30:41.459900Z",
+ "started_at": "2026-12-08T22:15:04.037751Z",
+ "finished_at": "2026-12-08T22:22:45.142040Z",
  "mode": "run",
- "lookback_since": "2026-12-04T13:38:10.130151Z",
+ "lookback_since": "2026-12-07T10:15:04.037751Z",
  "sources": [
   {
    "name": "greenhouse",
    "ok": true,
-   "count": 14005,
+   "count": 14017,
    "checked": 110,
    "error": null,
    "warnings": [
@@ -15,49 +15,91 @@
     "Hightouch: 404 not found",
     "Iterable: 404 not found"
    ],
-   "seconds": 31.3
+   "seconds": 28.3
   },
   {
    "name": "lever",
    "ok": true,
-   "count": 1800,
+   "count": 1794,
    "checked": 17,
    "error": null,
    "warnings": [],
-   "seconds": 13.9
+   "seconds": 22.2
   },
   {
    "name": "ashby",
    "ok": true,
-   "count": 5610,
+   "count": 5594,
    "checked": 79,
    "error": null,
    "warnings": [
     "Cedar: 404 not found",
     "Cursor: 404 not found"
    ],
-   "seconds": 23.8
+   "seconds": 20.7
   },
   {
    "name": "workday",
    "ok": true,
-   "count": 894,
+   "count": 186,
    "checked": 55,
    "error": null,
    "warnings": [
-    "Nasdaq: 403 blocked",
-    "Truist: 429 rate-limited"
+    "Mastercard: 429 rate-limited",
+    "Booz Allen: 429 rate-limited",
+    "Prudential: 429 rate-limited",
+    "Global Payments: 429 rate-limited",
+    "Truist: 429 rate-limited",
+    "Cisco: 429 rate-limited",
+    "Guidehouse: 429 rate-limited",
+    "S&P Global: 429 rate-limited",
+    "PNC: 429 rate-limited",
+    "Synchrony: 429 rate-limited",
+    "T. Rowe Price: 429 rate-limited",
+    "Marsh McLennan (Oliver Wyman, Mercer): 429 rate-limited",
+    "Intel: 429 rate-limited",
+    "Adobe: 429 rate-limited",
+    "Frost Bank: 429 rate-limited",
+    "Carlyle: 429 rate-limited",
+    "Chevron: 429 rate-limited",
+    "Apollo: 429 rate-limited",
+    "Morningstar: 429 rate-limited",
+    "Raymond James: 429 rate-limited",
+    "HPE: 429 rate-limited",
+    "Nasdaq: 429 rate-limited",
+    "Citi: 429 rate-limited",
+    "TIAA: 429 rate-limited",
+    "Southwest Airlines: 429 rate-limited",
+    "AT&T: 429 rate-limited",
+    "State Street: 429 rate-limited",
+    "NVIDIA: 429 rate-limited",
+    "Disney: 429 rate-limited",
+    "Blackstone: 429 rate-limited",
+    "Target: 429 rate-limited",
+    "Kimberly-Clark: 429 rate-limited",
+    "Workday: 429 rate-limited",
+    "FIS: 429 rate-limited",
+    "Visa: 429 rate-limited",
+    "Fiserv: 429 rate-limited",
+    "Wells Fargo: 429 rate-limited",
+    "USAA: 429 rate-limited",
+    "Invesco: 429 rate-limited",
+    "Fidelity Investments: 429 rate-limited",
+    "U.S. Bank: 429 rate-limited",
+    "Home Depot: 429 rate-limited",
+    "PayPal: 429 rate-limited",
+    "Vanguard: 429 rate-limited"
    ],
-   "seconds": 97.5
+   "seconds": 54.3
   },
   {
    "name": "oracle",
    "ok": true,
-   "count": 161,
+   "count": 162,
    "checked": 1,
    "error": null,
    "warnings": [],
-   "seconds": 85.8
+   "seconds": 62.1
   },
   {
    "name": "eightfold",
@@ -66,34 +108,34 @@
    "checked": 1,
    "error": null,
    "warnings": [],
-   "seconds": 30.0
+   "seconds": 17.2
   },
   {
    "name": "github_lists",
    "ok": true,
-   "count": 7691,
+   "count": 7664,
    "checked": 2,
    "error": null,
    "warnings": [],
-   "seconds": 7.0
+   "seconds": 1.9
   }
  ],
- "collected": 30167,
- "unique": 23786,
- "new": 23643,
- "matched": 8,
- "emailed": 8,
+ "collected": 29423,
+ "unique": 23269,
+ "new": 23155,
+ "matched": 0,
+ "emailed": 0,
  "overflow": 0,
  "drop_counts": {
-  "posting_type": 17613,
-  "role_family": 4701,
-  "season": 801,
-  "degree_level": 20,
-  "location": 264,
-  "grad_year": 15,
-  "exclude": 15,
-  "non_us": 196,
-  "part_time_location": 10
+  "posting_type": 17614,
+  "role_family": 4385,
+  "season": 780,
+  "degree_level": 12,
+  "grad_year": 10,
+  "exclude": 10,
+  "location": 233,
+  "non_us": 105,
+  "part_time_location": 6
  },
  "drops": [
   {
@@ -279,13 +321,6 @@
    "detail": null
   },
   {
-   "id": "a2fed61acb38a0eb",
-   "title": "Growth Marketing Sr. Associate, New Channels",
-   "company": "Acorns",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "851b78e3f42356ba",
    "title": "Senior Full-Stack Software Engineer, Community Building",
    "company": "Acorns",
@@ -440,7 +475,7 @@
    "detail": null
   },
   {
-   "id": "cf6f783f2b491538",
+   "id": "57a00f71f6482591",
    "title": "Senior Account Executive, AU, SME & Growth",
    "company": "Airwallex",
    "reason": "posting_type",
@@ -790,8 +825,8 @@
    "detail": null
   },
   {
-   "id": "c72afc04de011f85",
-   "title": "Technical Support Lead (Asia Pacific incl. China coverage)",
+   "id": "fe21115de5d5e73d",
+   "title": "Technical Support Lead (Asia Pacific incl. China coverage-Mandarin Must)",
    "company": "Airwallex",
    "reason": "posting_type",
    "detail": null
@@ -1595,13 +1630,6 @@
    "detail": null
   },
   {
-   "id": "ddece2c9cd254dc6",
-   "title": "Account Manager, Enterprise",
-   "company": "Airwallex",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "e98221fe5ffebb25",
    "title": "Manager, Operations, KR",
    "company": "Airwallex",
@@ -2267,13 +2295,6 @@
    "detail": null
   },
   {
-   "id": "99fc3388f04270f7",
-   "title": "Senior Manager, Product Success, T:0 (Agentic Finance)",
-   "company": "Airwallex",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "3ef19f9dfd1f14c7",
    "title": "Account Executive, Commerical",
    "company": "Airwallex",
@@ -2365,13 +2386,6 @@
    "detail": null
   },
   {
-   "id": "6ab7df79370b2f96",
-   "title": "Assistant Relationship Manager, Enterprise",
-   "company": "Airwallex",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "1e19cda07d3cdb35",
    "title": "Customer Success Manager, SME & Growth (ANZ)",
    "company": "Airwallex",
@@ -2407,13 +2421,6 @@
    "detail": null
   },
   {
-   "id": "033f40c4e23a869d",
-   "title": "Senior Mobile Engineer (iOS), Global Payments",
-   "company": "Airwallex",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "6de57ea88f5a5d98",
    "title": "Lead, Payments/Scheme Economics",
    "company": "Airwallex",
@@ -2430,20 +2437,6 @@
   {
    "id": "9a04e1492beefa8c",
    "title": "Engineering Manager, Issuing Platform",
-   "company": "Airwallex",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "0266f618865c58aa",
-   "title": "Engineering Manager, GTPN Platform (Seoul)",
-   "company": "Airwallex",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "43d7f7fb89fed987",
-   "title": "Engineering Lead, GTPN Platform (Seoul)",
    "company": "Airwallex",
    "reason": "posting_type",
    "detail": null
@@ -2554,13 +2547,6 @@
    "detail": null
   },
   {
-   "id": "a4c8e12b03e900ff",
-   "title": "Founding Account Executive, SME & Growth (Poland)",
-   "company": "Airwallex",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "8e92e2fa77494ee8",
    "title": "Solutions Engineer , Embedded Finance",
    "company": "Airwallex",
@@ -2591,13 +2577,6 @@
   {
    "id": "43dea0963509a401",
    "title": "Staff Product Security Engineer",
-   "company": "Airwallex",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "e20e7e6deb665cc0",
-   "title": "Sales Development (Lead Generation) - SME & Growth, KL",
    "company": "Airwallex",
    "reason": "posting_type",
    "detail": null
@@ -2792,8 +2771,8 @@
    "detail": null
   },
   {
-   "id": "ea2d3624fcd35fa1",
-   "title": "Team Manager, Account Management, SME & Growth, Malaysia",
+   "id": "f0a510e6dfdfd0d7",
+   "title": "Senior Manager, Account Management, SME & Growth, Malaysia",
    "company": "Airwallex",
    "reason": "posting_type",
    "detail": null
@@ -2939,13 +2918,6 @@
    "detail": null
   },
   {
-   "id": "c7783ec8de520d57",
-   "title": "Senior Associate, Product Success, T:0 (Agentic Finance)",
-   "company": "Airwallex",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "4ee3fdaf4237787e",
    "title": "Senior Corporate Security Engineer_China",
    "company": "Airwallex",
@@ -3004,6 +2976,13 @@
   {
    "id": "16eea0867550c4ae",
    "title": "Customer Success Manager, SME & Growth, DACH",
+   "company": "Airwallex",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "03f812e87e6ae7c4",
+   "title": "Sales Director, Israel",
    "company": "Airwallex",
    "reason": "posting_type",
    "detail": null
@@ -3282,6 +3261,13 @@
    "detail": null
   },
   {
+   "id": "72df39f9dbef67fb",
+   "title": "Sales Development Representative, Benelux",
+   "company": "Airwallex",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
    "id": "81d397b37abb7a50",
    "title": "Customer Success Manager, SME & Growth",
    "company": "Airwallex",
@@ -3303,8 +3289,8 @@
    "detail": null
   },
   {
-   "id": "ff71531857628536",
-   "title": "Senior Counsel, Commercial Legal, Canada",
+   "id": "6fb182ff7afb2438",
+   "title": "Counsel, Commercial Legal, Canada",
    "company": "Airwallex",
    "reason": "posting_type",
    "detail": null
@@ -3926,13 +3912,6 @@
    "detail": null
   },
   {
-   "id": "a66cec44206f1a80",
-   "title": "Paralegal",
-   "company": "Cube",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "5607c231845f26ff",
    "title": "Quality Assurance Analyst",
    "company": "Cube",
@@ -3982,13 +3961,6 @@
    "detail": null
   },
   {
-   "id": "3ad0df6d3e32e276",
-   "title": "MLOps Engineer",
-   "company": "Cube",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "a53a2f419b98237a",
    "title": "Enterprise Sales Director",
    "company": "Cube",
@@ -4012,6 +3984,13 @@
   {
    "id": "da3dbb31bae04fe0",
    "title": "Legal Counsel",
+   "company": "Cube",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "109fe29364400c45",
+   "title": "Content Capture Automation Junior Analyst",
    "company": "Cube",
    "reason": "posting_type",
    "detail": null
@@ -4108,6 +4087,13 @@
    "detail": null
   },
   {
+   "id": "fcfdff00c53bc27e",
+   "title": "Recruiter",
+   "company": "Dave",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
    "id": "8eb6a9afb015abb9",
    "title": "Customer Success Manager",
    "company": "Expensify",
@@ -4150,6 +4136,13 @@
    "detail": null
   },
   {
+   "id": "830cd54fd15cc292",
+   "title": "Client Success Manager III, Mid-Market",
+   "company": "Juniper Square",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
    "id": "1ee53d4b285c27af",
    "title": "Associate II, Fund Administration (Accounting)",
    "company": "Juniper Square",
@@ -4164,8 +4157,8 @@
    "detail": null
   },
   {
-   "id": "ac9d97986e41a04c",
-   "title": "Client Support Specialist I",
+   "id": "ed85682acd92e485",
+   "title": "Client Support Specialist III",
    "company": "Juniper Square",
    "reason": "posting_type",
    "detail": null
@@ -4257,6 +4250,13 @@
   {
    "id": "577b28e25bcb52d5",
    "title": "Social Media Manager",
+   "company": "Juniper Square",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "cc6b6b69673fc67f",
+   "title": "Senior People Business Partner",
    "company": "Juniper Square",
    "reason": "posting_type",
    "detail": null
@@ -4360,15 +4360,8 @@
    "detail": null
   },
   {
-   "id": "293163b82942a2ad",
-   "title": "Senior Security Engineer, Vulnerability Management (India)",
-   "company": "Juniper Square",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "b6d3562d029bb9ff",
-   "title": "Staff Security Engineer, Detection & Response (India)",
+   "id": "a47bc6d9bcefdaf3",
+   "title": "Lead Security Engineer, Vulnerability Management (India)",
    "company": "Juniper Square",
    "reason": "posting_type",
    "detail": null
@@ -4381,15 +4374,8 @@
    "detail": null
   },
   {
-   "id": "be9c3d67fe8cf80e",
-   "title": "Senior Associate, Fund Administration (Accounting) - India",
-   "company": "Juniper Square",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "ff476b4aea0c10b8",
-   "title": "Principal Engineer - India (Remote)",
+   "id": "f301a8ddd33aa1ce",
+   "title": "Principal Software Engineer - India",
    "company": "Juniper Square",
    "reason": "posting_type",
    "detail": null
@@ -4446,6 +4432,13 @@
   {
    "id": "fc65c315a6515fc6",
    "title": "Senior Automation Product Manager",
+   "company": "Lemonade",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "91b68b06a716785c",
+   "title": "CLX Pet Advocate",
    "company": "Lemonade",
    "reason": "posting_type",
    "detail": null
@@ -4689,6 +4682,13 @@
    "detail": null
   },
   {
+   "id": "70bbfa34fe44ac36",
+   "title": "Senior Product Manager, Pricing Intelligence",
+   "company": "Lemonade",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
    "id": "0dc6386ec4073a56",
    "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
    "company": "Lemonade",
@@ -4745,8 +4745,8 @@
    "detail": null
   },
   {
-   "id": "6c07af98ffa1f8c9",
-   "title": "Group Product Manager",
+   "id": "cbed3f85780db248",
+   "title": "Director of Product Management",
    "company": "Middesk",
    "reason": "posting_type",
    "detail": null
@@ -4892,8 +4892,8 @@
    "detail": null
   },
   {
-   "id": "397443851f86a891",
-   "title": "Senior Compliance Specialist",
+   "id": "35d7581889a8bf0a",
+   "title": "Compliance Specialist",
    "company": "Novo",
    "reason": "posting_type",
    "detail": null
@@ -4948,6 +4948,13 @@
    "detail": null
   },
   {
+   "id": "3530ad89635c1c4e",
+   "title": "AI Security Manager",
+   "company": "Nubank",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
    "id": "83b13077bcda7686",
    "title": "Tech Lead Software Engineer",
    "company": "Nubank",
@@ -4969,7 +4976,7 @@
    "detail": null
   },
   {
-   "id": "fae81c89156cdf63",
+   "id": "78d679da8c2ec9b4",
    "title": "Senior Business Analyst",
    "company": "Nubank",
    "reason": "posting_type",
@@ -5375,7 +5382,7 @@
    "detail": null
   },
   {
-   "id": "d09199cc4a3425c3",
+   "id": "e84bf906fa107b74",
    "title": "Senior Product Counsel, U.S. Products",
    "company": "Nubank",
    "reason": "posting_type",
@@ -5419,13 +5426,6 @@
   {
    "id": "f0eee8c5ff5a6826",
    "title": "Total Rewards Expert",
-   "company": "Nubank",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "7d87acf1f4905e37",
-   "title": "Senior Product Manager - Registration Experience",
    "company": "Nubank",
    "reason": "posting_type",
    "detail": null
@@ -5489,6 +5489,27 @@
   {
    "id": "5e8d82606c60b099",
    "title": "Staff Software Engineer - Exclusiva para Pessoas com Deficiência",
+   "company": "Nubank",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "cbf4b27039ed65d8",
+   "title": "Social Media Specialist",
+   "company": "Nubank",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "3455d53b4cfb7117",
+   "title": "Media Manager",
+   "company": "Nubank",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "76c8d067245f78f2",
+   "title": "Head of Financial Crime Risk, US",
    "company": "Nubank",
    "reason": "posting_type",
    "detail": null
@@ -6138,13 +6159,6 @@
    "detail": null
   },
   {
-   "id": "cd3c1850a78e584c",
-   "title": "Customer Operations Engineer",
-   "company": "Plaid",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "71a5c30c43c11a86",
    "title": "Accounting Operations",
    "company": "Plaid",
@@ -6399,13 +6413,6 @@
   {
    "id": "f18652bd30fddbd3",
    "title": "Executive Operations Leader",
-   "company": "Plaid",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "454ce4ecba53a3d2",
-   "title": "Corporate Engineer",
    "company": "Plaid",
    "reason": "posting_type",
    "detail": null
@@ -6754,6 +6761,13 @@
    "detail": null
   },
   {
+   "id": "a9b5b855fbbac7ec",
+   "title": "Staff Software Engineer - KYA & Agent Intelligence",
+   "company": "Plaid",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
    "id": "b6905984b86a1050",
    "title": "Engineering Manager - Supply & Traffic",
    "company": "Plaid",
@@ -7027,8 +7041,8 @@
    "detail": null
   },
   {
-   "id": "704ef85a53c27ea9",
-   "title": "Software Engineer, Backend, Fraud & Identity",
+   "id": "f62393c20d28e5bc",
+   "title": "Software Engineer, Backend, Identity",
    "company": "Ramp",
    "reason": "posting_type",
    "detail": null
@@ -7251,6 +7265,13 @@
    "detail": null
   },
   {
+   "id": "56d4bf87d9338321",
+   "title": "Office Manager, SF",
+   "company": "Ramp",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
    "id": "5f0568e7e1772e92",
    "title": "Software Engineer, Forward Deployed, AI Solutions",
    "company": "Ramp",
@@ -7335,8 +7356,8 @@
    "detail": null
   },
   {
-   "id": "02e3c8cfac6f2015",
-   "title": "GTM Business Systems Engineer, Quote-to-Cash",
+   "id": "13ed6b3752acb53b",
+   "title": "Senior Business Systems Engineer, Quote-to-Cash",
    "company": "Ramp",
    "reason": "posting_type",
    "detail": null
@@ -7358,13 +7379,6 @@
   {
    "id": "ec46028e6c636d8a",
    "title": "Manager, Fraud Operations",
-   "company": "Ramp",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "d0c74eb68c32d92b",
-   "title": "GTM Senior Business Systems Analyst, Marketing & Pre-Sales",
    "company": "Ramp",
    "reason": "posting_type",
    "detail": null
@@ -7902,13 +7916,6 @@
    "detail": null
   },
   {
-   "id": "05945acb2e6d1f8f",
-   "title": "Senior Machine Learning Engineer",
-   "company": "Relay",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "c0d6066cd66176ca",
    "title": "Shift Manager - London",
    "company": "Relay",
@@ -8168,8 +8175,8 @@
    "detail": null
   },
   {
-   "id": "3883d494ba16d2b4",
-   "title": "Sales Development Representative",
+   "id": "c83e34fd2cfe39d2",
+   "title": "Outside Sales Development Representative",
    "company": "Relay",
    "reason": "posting_type",
    "detail": null
@@ -8616,13 +8623,6 @@
    "detail": null
   },
   {
-   "id": "1089110eba2cd8f1",
-   "title": "Partnerships, Accounting & Advisory",
-   "company": "Rillet",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "97aaf6597d9604ca",
    "title": "Partnerships, Technology & Product",
    "company": "Rillet",
@@ -8826,20 +8826,6 @@
    "detail": null
   },
   {
-   "id": "bf735d6d72df8934",
-   "title": "General Manager - Mexico",
-   "company": "Sardine",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "8c9efc1c9ab9e5da",
-   "title": "Senior Applied AI Research Scientist",
-   "company": "Sardine",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "a447e60690782776",
    "title": "Forward Deployed Engineer, Integrations",
    "company": "Sardine",
@@ -8891,13 +8877,6 @@
   {
    "id": "3f0c15336c075fd0",
    "title": "People Business Partner - Tech",
-   "company": "Sardine",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "6de47652c2c50947",
-   "title": "Fullstack Engineer, Investigator Tools",
    "company": "Sardine",
    "reason": "posting_type",
    "detail": null
@@ -9001,13 +8980,6 @@
    "detail": null
   },
   {
-   "id": "a7db61c37d185990",
-   "title": "Pre-Sales Solution Consultant, Big Tech/AI",
-   "company": "Socure",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "d82e8b7010d09d75",
    "title": "Senior Data Scientist - Digital Intelligence, Device Signals",
    "company": "Socure",
@@ -9045,13 +9017,6 @@
   {
    "id": "35c45c6820d4805d",
    "title": "Senior Software Engineer",
-   "company": "Socure",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "b1aa3da5d09274ea",
-   "title": "Senior Product Manager, Core Fraud Services",
    "company": "Socure",
    "reason": "posting_type",
    "detail": null
@@ -9101,13 +9066,6 @@
   {
    "id": "da6162cc3cffed8d",
    "title": "Product Lead - Workforce Solutions",
-   "company": "Socure",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "3afc4b605ba97707",
-   "title": "Senior Pre-Sales Solution Consulting, Gaming",
    "company": "Socure",
    "reason": "posting_type",
    "detail": null
@@ -9302,13 +9260,6 @@
    "detail": null
   },
   {
-   "id": "0deba29b43473340",
-   "title": "Senior Solution Consultant, Payments",
-   "company": "Socure",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "9d56ecfb866a15ce",
    "title": "Platform Solution Consultant, Public Sector",
    "company": "Socure",
@@ -9451,6 +9402,13 @@
   {
    "id": "7062d6f67add3285",
    "title": "Senior Account Executive, Banking & Financial Services",
+   "company": "Socure",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "431fc8fbfed58131",
+   "title": "Senior Financial Analyst",
    "company": "Socure",
    "reason": "posting_type",
    "detail": null
@@ -9750,6 +9708,13 @@
    "detail": null
   },
   {
+   "id": "6b4ac09394c28131",
+   "title": "Director of Engineering, Agentic Engineering",
+   "company": "1Password",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
    "id": "54bb2c3cc8934a8e",
    "title": "Senior Data Analyst, Enterprise",
    "company": "1Password",
@@ -9960,8 +9925,15 @@
    "detail": null
   },
   {
-   "id": "8aed9b9863ba6bee",
-   "title": "Director of Product Management, Agentic Identity",
+   "id": "3976adffa7f24a24",
+   "title": "Senior Implementation Project Manager",
+   "company": "1Password",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "d7bec882f8d6d5cf",
+   "title": "Director of Product Management, Agentic Identity (Apono)",
    "company": "1Password",
    "reason": "posting_type",
    "detail": null
@@ -10352,13 +10324,6 @@
    "detail": null
   },
   {
-   "id": "d85d191d51280241",
-   "title": "Senior Strategic Implementation Specialist - Americas",
-   "company": "Ashby",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "4d9fdcbbf34fdd98",
    "title": "Mid-Market Implementation Specialist - EMEA",
    "company": "Ashby",
@@ -10443,13 +10408,6 @@
    "detail": null
   },
   {
-   "id": "b52cd67bf05cf7e6",
-   "title": "Sr. Product Marketing Manager, Enterprise",
-   "company": "Ashby",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "46973f0ef5b74d98",
    "title": "Manager of Strategic Customer Success",
    "company": "Ashby",
@@ -10513,6 +10471,13 @@
    "detail": null
   },
   {
+   "id": "a35e463e6ef03873",
+   "title": "Senior Product Manager",
+   "company": "Ashby",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
    "id": "94cecba302982632",
    "title": "Senior Security Engineer - Corporate Security",
    "company": "Ashby",
@@ -10529,13 +10494,6 @@
   {
    "id": "3ea077494c68e1b2",
    "title": "Community Lead & Talent Acquisition Advisor - DACH",
-   "company": "Ashby",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "c9b80a18acbc3913",
-   "title": "Product Marketing Manager, Release Marketer",
    "company": "Ashby",
    "reason": "posting_type",
    "detail": null
@@ -10562,6 +10520,13 @@
    "detail": null
   },
   {
+   "id": "800fa5210a19c31a",
+   "title": "Support Engineering Manager - NAMER",
+   "company": "Ashby",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
    "id": "218e224bf744e132",
    "title": "Sales Manager, Mid-Market - EMEA",
    "company": "Ashby",
@@ -10583,8 +10548,15 @@
    "detail": null
   },
   {
-   "id": "c6b64f775e0f77f4",
-   "title": "Head of Customer Education",
+   "id": "873003c81425b84c",
+   "title": "Product Support Engineer - NAMER",
+   "company": "Ashby",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "1d93f1d15dab02f0",
+   "title": "Mid Market Account Executive - Americas (West)",
    "company": "Ashby",
    "reason": "posting_type",
    "detail": null
@@ -10692,6 +10664,13 @@
    "title": "Manufacturing Engineering Intern",
    "company": "Base Power",
    "reason": "role_family",
+   "detail": null
+  },
+  {
+   "id": "22adb004dbf60716",
+   "title": "Software Engineer, Systems Integration",
+   "company": "Base Power",
+   "reason": "posting_type",
    "detail": null
   },
   {
@@ -11458,13 +11437,6 @@
    "detail": null
   },
   {
-   "id": "97d02c8917e3fe7d",
-   "title": "Creative Content Specialist",
-   "company": "Base Power",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "8b82e29f26327fad",
    "title": "Electrical Engineering Intern",
    "company": "Base Power",
@@ -11773,6 +11745,13 @@
    "detail": null
   },
   {
+   "id": "fbb9eb91cbe3a493",
+   "title": "Supplier Industrialization Engineering Intern",
+   "company": "Base Power",
+   "reason": "role_family",
+   "detail": null
+  },
+  {
    "id": "aa86e108e3dd6927",
    "title": "Technical Solution Architect",
    "company": "Benchling",
@@ -11787,7 +11766,7 @@
    "detail": null
   },
   {
-   "id": "bb6615efa36d61a4",
+   "id": "8df93e98761accdb",
    "title": "Global Partner Lead",
    "company": "Benchling",
    "reason": "posting_type",
@@ -13222,6 +13201,13 @@
    "detail": null
   },
   {
+   "id": "61212a9e88a25f47",
+   "title": "Senior Endpoint Security Engineer",
+   "company": "Crusoe",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
    "id": "43712a4596b764df",
    "title": "Senior External Communications Manager",
    "company": "Crusoe",
@@ -13348,8 +13334,8 @@
    "detail": null
   },
   {
-   "id": "61634fe22ba91f20",
-   "title": "Senior Software Engineer, Security",
+   "id": "3e8c94ba1a102914",
+   "title": "Staff Security Software Engineer",
    "company": "Crusoe",
    "reason": "posting_type",
    "detail": null
@@ -13502,25 +13488,11 @@
    "detail": null
   },
   {
-   "id": "3a8b843174f0aaa0",
-   "title": "Marketing Operations Intern",
-   "company": "Crusoe",
-   "reason": "location",
-   "detail": null
-  },
-  {
    "id": "c18056aaaf42c4a4",
    "title": "Content and Social Media Marketing Intern",
    "company": "Crusoe",
    "reason": "grad_year",
    "detail": "2027–2028"
-  },
-  {
-   "id": "a1052305debde88b",
-   "title": "Marketing Operations Intern",
-   "company": "Crusoe",
-   "reason": "grad_year",
-   "detail": "…–2027"
   },
   {
    "id": "1e5a2e51c2334d3c",
@@ -13880,13 +13852,6 @@
    "detail": null
   },
   {
-   "id": "9616a541239a2432",
-   "title": "Senior Staff Software Engineer, Storage DPU",
-   "company": "Crusoe",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "f3d29e17011ab6ee",
    "title": "Senior Staff Optics Engineer, Network Qualification & Strategy",
    "company": "Crusoe",
@@ -14034,13 +13999,6 @@
    "detail": null
   },
   {
-   "id": "1743b46f662f92fe",
-   "title": "Staff Network Engineer, Storage",
-   "company": "Crusoe",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "b9891fea5d0d5917",
    "title": "Manager, Cloud Product Finance",
    "company": "Crusoe",
@@ -14050,13 +14008,6 @@
   {
    "id": "e8da6ddc197c4898",
    "title": "Mechanical Engineer I",
-   "company": "Crusoe",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "ca7657322256d272",
-   "title": "Senior Product Manager, Platform Engineering",
    "company": "Crusoe",
    "reason": "posting_type",
    "detail": null
@@ -14078,13 +14029,6 @@
   {
    "id": "bc3b105b05e01c02",
    "title": "Travel Programs Specialist",
-   "company": "Crusoe",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "a6cef5823601b0ad",
-   "title": "Senior Staff Software Engineer, Storage",
    "company": "Crusoe",
    "reason": "posting_type",
    "detail": null
@@ -14176,6 +14120,13 @@
   {
    "id": "09254d33b9677db7",
    "title": "Manager, Logistics & Asset Management",
+   "company": "Crusoe",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "3bc3e6033a202f34",
+   "title": "Service Desk",
    "company": "Crusoe",
    "reason": "posting_type",
    "detail": null
@@ -14706,8 +14657,22 @@
    "detail": null
   },
   {
+   "id": "f3886dfb871abfd2",
+   "title": "Staff Test Engineer",
+   "company": "Crusoe",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
    "id": "69bac85b1304b619",
    "title": "Health, Safety, and Environmental (HSE) Specialist, Programs and Project Specialist",
+   "company": "Crusoe",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "ce2526d72a9944e6",
+   "title": "Staff Manufacturing Quality Engineer",
    "company": "Crusoe",
    "reason": "posting_type",
    "detail": null
@@ -14722,6 +14687,13 @@
   {
    "id": "a559844adf568dda",
    "title": "Senior Staff Software Engineer, DC Infrastructure",
+   "company": "Crusoe",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "779de316f89f44f2",
+   "title": "Staff Manufacturing Quality Engineer",
    "company": "Crusoe",
    "reason": "posting_type",
    "detail": null
@@ -15147,13 +15119,6 @@
    "detail": null
   },
   {
-   "id": "6ece61d64f360ac4",
-   "title": "Business Operations, Growth",
-   "company": "Decagon",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "51b6ab8593038cdb",
    "title": "Field Marketing Manager",
    "company": "Decagon",
@@ -15266,6 +15231,13 @@
    "detail": null
   },
   {
+   "id": "27b382b0a251340e",
+   "title": "Data Scientist, Analytics",
+   "company": "Decagon",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
    "id": "c6c787c3f7014db0",
    "title": "Legal Operations Manager",
    "company": "Decagon",
@@ -15289,6 +15261,13 @@
   {
    "id": "06c2112e57531f7f",
    "title": "Head of Commercial Legal",
+   "company": "Decagon",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "95552eb2d92ed84e",
+   "title": "Agent Strategy Manager - Spanish Speaking",
    "company": "Decagon",
    "reason": "posting_type",
    "detail": null
@@ -15352,6 +15331,13 @@
   {
    "id": "4c7466952c726621",
    "title": "Sales Development - Turkey",
+   "company": "ElevenLabs",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "5100888843d46a3a",
+   "title": "Production Manager (English Speaking)",
    "company": "ElevenLabs",
    "reason": "posting_type",
    "detail": null
@@ -15553,13 +15539,6 @@
    "detail": null
   },
   {
-   "id": "c8b224df995a5ba6",
-   "title": "B2B Marketing - LATAM Southern Cone",
-   "company": "ElevenLabs",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "4a6fc34017811b5a",
    "title": "Head of Strategic Pursuits",
    "company": "ElevenLabs",
@@ -15604,13 +15583,6 @@
   {
    "id": "3fc2cbdc86645d69",
    "title": "Developer Experience Engineer",
-   "company": "ElevenLabs",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "86b82b61b9294cc0",
-   "title": "Enterprise Account Executive - India",
    "company": "ElevenLabs",
    "reason": "posting_type",
    "detail": null
@@ -15756,13 +15728,6 @@
    "detail": null
   },
   {
-   "id": "87054acd9006ed35",
-   "title": "Full-Stack Engineer - ElevenAPI",
-   "company": "ElevenLabs",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "149aba702e8bf488",
    "title": "Full-Stack Engineer - ElevenCreative Enterprise",
    "company": "ElevenLabs",
@@ -15798,6 +15763,13 @@
    "detail": null
   },
   {
+   "id": "6d48d31d7290e5c6",
+   "title": "Full-Stack Engineer - ElevenMusic",
+   "company": "ElevenLabs",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
    "id": "4b274c284810db04",
    "title": "Android Engineer - Creative App",
    "company": "ElevenLabs",
@@ -15821,6 +15793,13 @@
   {
    "id": "84e60416d12663c7",
    "title": "Hyperscaler & Systems Integrator Partner Manager (North America)",
+   "company": "ElevenLabs",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "f06e989c865bb441",
+   "title": "B2B Marketing - India",
    "company": "ElevenLabs",
    "reason": "posting_type",
    "detail": null
@@ -15898,6 +15877,13 @@
   {
    "id": "64cac4537d495495",
    "title": "Global Healthcare Industry Lead",
+   "company": "ElevenLabs",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "75051f2432fd955b",
+   "title": "Content Operations - Audiobooks",
    "company": "ElevenLabs",
    "reason": "posting_type",
    "detail": null
@@ -16666,13 +16652,6 @@
    "detail": null
   },
   {
-   "id": "ac7842ba49ad9776",
-   "title": "Senior Product Operations Manager, Integrations",
-   "company": "Harvey",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "959383b0704a61f0",
    "title": "GTM Systems Administrator, EMEA",
    "company": "Harvey",
@@ -16750,20 +16729,6 @@
    "detail": null
   },
   {
-   "id": "2dffb75e2adbbfb5",
-   "title": "Senior Manager, Product Design, Admin and Enterprise Platform",
-   "company": "Harvey",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "d211e5601672a8f3",
-   "title": "Manager, Customer Experience",
-   "company": "Harvey",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "555b2d30a65f3243",
    "title": "Account Executive, SMB (German Speaking)",
    "company": "Harvey",
@@ -16834,13 +16799,6 @@
    "detail": null
   },
   {
-   "id": "0f830558667e48a7",
-   "title": "Account Executive, Enterprise, Asset Management",
-   "company": "Harvey",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "fcbe21bd113a67c2",
    "title": "Program Manager, Product Systems and Insights",
    "company": "Harvey",
@@ -16871,13 +16829,6 @@
   {
    "id": "677c732757be6774",
    "title": "GTM Product Enablement Manager",
-   "company": "Harvey",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "bc6d86185e0a76fd",
-   "title": "Forward Deployed Finance Engineer, Private Credit",
    "company": "Harvey",
    "reason": "posting_type",
    "detail": null
@@ -16988,13 +16939,6 @@
    "detail": null
   },
   {
-   "id": "b78084087a8f3fe0",
-   "title": "Workplace Specialist",
-   "company": "Harvey",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "cca7bcfdc332f726",
    "title": "Senior/ Staff Product Manager, User Experience",
    "company": "Harvey",
@@ -17011,13 +16955,6 @@
   {
    "id": "8603a3f5b3b15d9e",
    "title": "Senior Deal Desk Analyst, APAC",
-   "company": "Harvey",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "f0bb0adeb9ea065a",
-   "title": "Recruiting Operations Generalist, EMEA",
    "company": "Harvey",
    "reason": "posting_type",
    "detail": null
@@ -17219,8 +17156,8 @@
    "detail": null
   },
   {
-   "id": "1dd3b3d8b4211c79",
-   "title": "Legal Engineer Manager, Product Specialist, Germany",
+   "id": "f6878b82de11191a",
+   "title": "Legal Engineer Manager, Germany",
    "company": "Harvey",
    "reason": "posting_type",
    "detail": null
@@ -17562,13 +17499,6 @@
    "detail": null
   },
   {
-   "id": "e83c594ad7543a26",
-   "title": "Senior Operations Associate",
-   "company": "Headway",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "a3d682e32b576e86",
    "title": "Counsel, Corporate & Risk",
    "company": "Headway",
@@ -17620,13 +17550,6 @@
   {
    "id": "4b4471a23782cb5d",
    "title": "Staff Software Engineer - Experimentation",
-   "company": "Headway",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "d30790a2d040cacc",
-   "title": "Staff Software Engineer (Journeys)",
    "company": "Headway",
    "reason": "posting_type",
    "detail": null
@@ -18073,8 +17996,8 @@
    "detail": null
   },
   {
-   "id": "d24f725372e94c20",
-   "title": "Lead Product Manager",
+   "id": "2da9f8f27fd074f7",
+   "title": "Product Manager",
    "company": "Hims & Hers",
    "reason": "posting_type",
    "detail": null
@@ -18131,13 +18054,6 @@
   {
    "id": "890ae9a8ad3dcb3f",
    "title": "Financial Analyst, FP&A",
-   "company": "Hims & Hers",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "23488bc476b73a49",
-   "title": "Product Manager, Platform",
    "company": "Hims & Hers",
    "reason": "posting_type",
    "detail": null
@@ -18885,6 +18801,27 @@
    "detail": null
   },
   {
+   "id": "e0243855a166d87c",
+   "title": "Director, State Government Affairs - California & Western Region",
+   "company": "Hims & Hers",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "63a42dc5a8262213",
+   "title": "Staff Platform Engineer",
+   "company": "Hims & Hers",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "c48dcafc3cec4e9f",
+   "title": "Inventory Control Specialist",
+   "company": "Hims & Hers",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
    "id": "0b62c9d4039c49a8",
    "title": "Senior Software Engineer, Full Stack",
    "company": "Hinge Health",
@@ -18985,13 +18922,6 @@
   {
    "id": "9a3aca2966e2f8f2",
    "title": "Director, Product Management",
-   "company": "Hinge Health",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "86bda9f439c825e5",
-   "title": "Client Executive",
    "company": "Hinge Health",
    "reason": "posting_type",
    "detail": null
@@ -19109,8 +19039,8 @@
    "detail": null
   },
   {
-   "id": "6c54df74c0baa4dd",
-   "title": "Senior Solutions Engineer / IT",
+   "id": "42d0723589600bca",
+   "title": "Senior Solutions Engineer",
    "company": "Hinge Health",
    "reason": "posting_type",
    "detail": null
@@ -19193,6 +19123,13 @@
    "detail": null
   },
   {
+   "id": "b6b2f9332f3efbbe",
+   "title": "Associate Enrollment Marketing Manager",
+   "company": "Hinge Health",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
    "id": "1b1af948ae7d39ed",
    "title": "Staff Software Engineer, Member Records",
    "company": "Hinge Health",
@@ -19202,13 +19139,6 @@
   {
    "id": "a12c0916f388757b",
    "title": "Client Success Manager- Mid Market",
-   "company": "Hinge Health",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
-   "id": "0bf1930960c57ae3",
-   "title": "Senior Financial Analyst, Strategic Finance (R&D & Reporting)",
    "company": "Hinge Health",
    "reason": "posting_type",
    "detail": null
@@ -20285,13 +20215,6 @@
    "detail": null
   },
   {
-   "id": "77d42cf33a7b4953",
-   "title": "Staff Accountant",
-   "company": "Notion",
-   "reason": "posting_type",
-   "detail": null
-  },
-  {
    "id": "9cf7b7b2983bb2df",
    "title": "Design Engineer, Notion.com",
    "company": "Notion",
@@ -20462,6 +20385,13 @@
   {
    "id": "376360fca48fc54f",
    "title": "CX Systems & Automation Lead",
+   "company": "Notion",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "11076adf9ea9f6bb",
+   "title": "Central Sales Strategy & Operations Lead",
    "company": "Notion",
    "reason": "posting_type",
    "detail": null
@@ -21095,9 +21025,121 @@
    "company": "OpenAI",
    "reason": "posting_type",
    "detail": null
+  },
+  {
+   "id": "92924a687de991ef",
+   "title": "Applied AI Architect",
+   "company": "OpenAI",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "cb84a3ecca56c871",
+   "title": "Account Director, Digital Natives",
+   "company": "OpenAI",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "dcd3c5a555719420",
+   "title": "Electrical Engineer, Robotics",
+   "company": "OpenAI",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "f048f9a7011c2534",
+   "title": "Software Engineer, ChatGPT Infrastructure",
+   "company": "OpenAI",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "4433ffba75ac0323",
+   "title": "Full Stack Software Engineer, Growth",
+   "company": "OpenAI",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "21fd5780e8ad6e44",
+   "title": "Software Engineer, Cloud Infrastructure",
+   "company": "OpenAI",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "06265454bea9a456",
+   "title": "Hardware Strategic Sourcing Manager, Optics",
+   "company": "OpenAI",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "5b9b026bdaa284c8",
+   "title": "Manager, Applied AI Engineering (Digital Natives)",
+   "company": "OpenAI",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "3123fde16bef4609",
+   "title": "Datacenter Networking Technician, AI Compute Deployment - Stargate",
+   "company": "OpenAI",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "cafade8705f6b93f",
+   "title": "Hardware Operations Engineer",
+   "company": "OpenAI",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "85fce1ba9f6c2fba",
+   "title": "Deployment Lead, Life Sciences",
+   "company": "OpenAI",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "c3810929d57407e4",
+   "title": "Software Engineer - Privacy & Compliance",
+   "company": "OpenAI",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "8260871a477a6d0f",
+   "title": "Training Performance Engineer",
+   "company": "OpenAI",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "01821d31ddba3fe4",
+   "title": "Security Engineer, Infrastructure Security",
+   "company": "OpenAI",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "17966de9386a6da1",
+   "title": "Protection Scientist Engineer, Integrity",
+   "company": "OpenAI",
+   "reason": "posting_type",
+   "detail": null
+  },
+  {
+   "id": "976282887a7ba520",
+   "title": "Account Director, Healthcare",
+   "company": "OpenAI",
+   "reason": "posting_type",
+   "detail": null
   }
  ],
  "notes": [],
- "email_sent": true,
- "email_kind": "digest"
+ "email_sent": false,
+ "email_kind": "none"
 }
