@@ -1,14 +1,14 @@
 {
 "version": 1,
-"last_successful_run_at": "2026-12-16T04:57:31.123835+00:00",
+"last_successful_run_at": "2026-12-16T20:11:18.140248+00:00",
 "source_ok": {
-"ashby": "2026-12-16T04:57:31.123835+00:00",
-"eightfold": "2026-12-16T04:57:31.123835+00:00",
-"github_lists": "2026-12-16T04:57:31.123835+00:00",
-"greenhouse": "2026-12-16T04:57:31.123835+00:00",
-"lever": "2026-12-16T04:57:31.123835+00:00",
+"ashby": "2026-12-16T20:11:18.140248+00:00",
+"eightfold": "2026-12-16T20:11:18.140248+00:00",
+"github_lists": "2026-12-16T20:11:18.140248+00:00",
+"greenhouse": "2026-12-16T20:11:18.140248+00:00",
+"lever": "2026-12-16T20:11:18.140248+00:00",
 "oracle": "2026-12-16T04:57:31.123835+00:00",
-"workday": "2026-12-16T04:57:31.123835+00:00"
+"workday": "2026-12-16T20:11:18.140248+00:00"
 },
 "entries": {
 "004c95afac5ae4a7": {
@@ -58,7 +58,7 @@
 "title": "2027 Intern - Digital Strategy Analyst, Strategic Advisory",
 "company": "Adobe",
 "fs": "2026-12-04",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -189,7 +189,7 @@
 "title": "Sales & Business Development Intern",
 "company": "Marsh McLennan (Oliver Wyman, Mercer)",
 "fs": "2026-11-05",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -242,7 +242,7 @@
 "title": "Summer Intern, Americas Sales Strategy",
 "company": "S&P Global",
 "fs": "2026-12-12",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -573,7 +573,7 @@
 "title": "Market Intelligence Sales Associate Internship",
 "company": "S&P Global",
 "fs": "2026-10-28",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1110,6 +1110,24 @@
 "st": "emailed",
 "fh": "5048a3454953"
 },
+"2c60eefab84b950c": {
+"c": "skydio",
+"t": "communications intern",
+"s": null,
+"l": [
+"remote",
+"san mateo"
+],
+"u": [
+"jobs.ashbyhq.com/skydio/1aea0bdd-0aa0-4aa7-b472-dd849cb07408"
+],
+"title": "Communications Intern",
+"company": "Skydio",
+"fs": "2026-12-16",
+"ls": "2026-12-16",
+"st": "emailed",
+"fh": "5048a3454953"
+},
 "2daf124259aad8c6": {
 "c": "nvidia",
 "t": "go to market strategy intern",
@@ -1121,7 +1139,7 @@
 "title": "Go-to-Market Strategy Intern - Summer 2027",
 "company": "NVIDIA",
 "fs": "2026-11-23",
-"ls": "2026-12-12",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1172,7 +1190,7 @@
 "title": "2027 Intern - Sales Velocity Analyst",
 "company": "Adobe",
 "fs": "2026-09-18",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "seeded",
 "fh": "5048a3454953"
 },
@@ -1447,7 +1465,7 @@
 "title": "Oliver Wyman - Consulting Intern (m/f/d) - Germany",
 "company": "Marsh McLennan (Oliver Wyman, Mercer)",
 "fs": "2026-11-20",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1687,7 +1705,7 @@
 "title": "2027 Intern - Adobe Sales Academy BDR",
 "company": "Adobe",
 "fs": "2026-09-18",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2272,7 +2290,7 @@
 "title": "Marsh Re: Capital & Advisory Intern - New York - College Program 2027",
 "company": "Marsh McLennan (Oliver Wyman, Mercer)",
 "fs": "2026-11-26",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2323,7 +2341,7 @@
 "title": "Summer intern, Marketing",
 "company": "S&P Global",
 "fs": "2026-12-12",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2340,7 +2358,7 @@
 "title": "Commercial Intern",
 "company": "S&P Global",
 "fs": "2026-12-12",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2355,7 +2373,7 @@
 "title": "University - Defense Strategy Intern",
 "company": "Booz Allen",
 "fs": "2026-12-04",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2387,7 +2405,7 @@
 "title": "Environmental Consulting and Risk Management Intern",
 "company": "Marsh McLennan (Oliver Wyman, Mercer)",
 "fs": "2026-11-20",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2436,7 +2454,7 @@
 "title": "Summer intern, Inside Sales",
 "company": "S&P Global",
 "fs": "2026-12-12",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2556,7 +2574,7 @@
 "title": "Summer 2027 Intern - Finance Operations Associate",
 "company": "Salesforce",
 "fs": "2026-09-21",
-"ls": "2026-11-06",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2692,7 +2710,7 @@
 "title": "Summer Associate, Finance Leadership Development Program (FLDP), New York- 2027",
 "company": "Marsh McLennan (Oliver Wyman, Mercer)",
 "fs": "2026-11-26",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3311,7 +3329,7 @@
 "title": "Summer Intern, Undergraduate Finance Innovation & Technology (FIT)- New York, 2027",
 "company": "Marsh McLennan (Oliver Wyman, Mercer)",
 "fs": "2026-10-15",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3360,7 +3378,7 @@
 "title": "2027 Investment Banking Summer Associate Program (CA) - Early Careers",
 "company": "Wells Fargo",
 "fs": "2026-11-23",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3464,7 +3482,7 @@
 "title": "2028 Investment Banking Summer Internship – Early Careers (Chicago/DC)",
 "company": "Wells Fargo",
 "fs": "2026-12-02",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3703,7 +3721,7 @@
 "title": "2028 Investment Banking Summer Internship – Early Careers (California)",
 "company": "Wells Fargo",
 "fs": "2026-12-02",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3933,7 +3951,7 @@
 "title": "Rates and OTC Products Internship - Summer 2027",
 "company": "CME Group",
 "fs": "2026-12-12",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -4497,7 +4515,7 @@
 "title": "2028 Investment Banking Summer Internship – Early Careers",
 "company": "Wells Fargo",
 "fs": "2026-12-02",
-"ls": "2026-12-15",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -5265,6 +5283,23 @@
 "st": "emailed",
 "fh": "5048a3454953"
 },
+"db38ba9aa185f03c": {
+"c": "caresource",
+"t": "ai healthcare operations intern",
+"s": "summer-2027",
+"l": [
+"in usa"
+],
+"u": [
+"caresource.wd1.myworkdayjobs.com/caresource/job/remote/xmlname-2027-summer-internship-program---ai-healthcare-operations_r14126"
+],
+"title": "AI Healthcare Operations Intern",
+"company": "CareSource",
+"fs": "2026-12-16",
+"ls": "2026-12-16",
+"st": "emailed",
+"fh": "5048a3454953"
+},
 "dcca0de8d7af13b7": {
 "c": "fenwick and west",
 "t": "forward deployed operations intern",
@@ -5861,7 +5896,7 @@
 "title": "Sales Operations Intern - 2027",
 "company": "NVIDIA",
 "fs": "2026-12-04",
-"ls": "2026-12-12",
+"ls": "2026-12-16",
 "st": "emailed",
 "fh": "5048a3454953"
 },
