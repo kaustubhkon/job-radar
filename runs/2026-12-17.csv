@@ -1,0 +1,4 @@
+score,category,company,title,location,season,posted_at,url,sources,reason,status
+59,Growth/GTM,Equitable Holdings,Marketing Insights & Analytics Intern,"New York, NY",summer-2027,2026-12-17,https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ,github_lists,,emailed
+56,Growth/GTM,NVIDIA,Technical Marketing Engineer Intern,United States,summer-2027,2026-10-31,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938,github_lists,,emailed
+56,PM,Qualcomm,Product Management Intern,"Seattle, WA, Louisville, KY, Austin, TX +9",summer-2027,2026-09-18,https://qualcomm.eightfold.ai/careers/job/446720741706,github_lists,,emailed

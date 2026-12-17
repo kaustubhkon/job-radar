@@ -1,14 +1,14 @@
 {
 "version": 1,
-"last_successful_run_at": "2026-12-16T20:11:18.140248+00:00",
+"last_successful_run_at": "2026-12-17T17:07:11.993723+00:00",
 "source_ok": {
-"ashby": "2026-12-16T20:11:18.140248+00:00",
-"eightfold": "2026-12-16T20:11:18.140248+00:00",
-"github_lists": "2026-12-16T20:11:18.140248+00:00",
-"greenhouse": "2026-12-16T20:11:18.140248+00:00",
-"lever": "2026-12-16T20:11:18.140248+00:00",
+"ashby": "2026-12-17T17:07:11.993723+00:00",
+"eightfold": "2026-12-17T17:07:11.993723+00:00",
+"github_lists": "2026-12-17T17:07:11.993723+00:00",
+"greenhouse": "2026-12-17T17:07:11.993723+00:00",
+"lever": "2026-12-17T17:07:11.993723+00:00",
 "oracle": "2026-12-16T04:57:31.123835+00:00",
-"workday": "2026-12-16T20:11:18.140248+00:00"
+"workday": "2026-12-17T17:07:11.993723+00:00"
 },
 "entries": {
 "004c95afac5ae4a7": {
@@ -41,7 +41,7 @@
 "title": "Enterprise Data Governance and Operations Intern",
 "company": "HighTower Advisors",
 "fs": "2026-12-15",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -90,7 +90,7 @@
 "title": "Quantitative Master’s Intern - Investments - Global Capital Markets",
 "company": "BlackRock",
 "fs": "2026-11-16",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -155,7 +155,7 @@
 "title": "LionTree - 2028 US Advisory Summer Analyst - NY",
 "company": "LionTree",
 "fs": "2026-10-12",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -206,7 +206,7 @@
 "title": "Tax Operations Intern",
 "company": "Coinbase",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -225,7 +225,7 @@
 "title": "Sales Enablement Product Management Intern",
 "company": "Constellation Brands",
 "fs": "2026-12-10",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -331,7 +331,7 @@
 "title": "Product Analyst Intern",
 "company": "Addepar",
 "fs": "2026-11-16",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -401,7 +401,7 @@
 "title": "Technology, Application Development, Summer Analyst, Jacksonville - USA, 2027",
 "company": "Citi",
 "fs": "2026-11-24",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -539,7 +539,7 @@
 "title": "Product Management Intern",
 "company": "Electric Power Engineers",
 "fs": "2026-11-30",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -556,7 +556,7 @@
 "title": "Investor Relations Intern (Summer 2027)",
 "company": "Robinhood",
 "fs": "2026-12-02",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -742,7 +742,7 @@
 "title": "2027 Fund Accounting Intern",
 "company": "Schonfeld",
 "fs": "2026-11-16",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -759,7 +759,7 @@
 "title": "Security Architecture, Engineering and Operations Intern",
 "company": "AutoNation",
 "fs": "2026-12-02",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -810,7 +810,7 @@
 "title": "Machine Learning Operations Intern",
 "company": "Intermountain Healthcare",
 "fs": "2026-11-13",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -861,7 +861,7 @@
 "title": "Product Management Intern - Product Management",
 "company": "BNY",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "seeded",
 "fh": "5048a3454953"
 },
@@ -939,7 +939,7 @@
 "title": "2028 Investment Banking Summer Analyst",
 "company": "William Blair",
 "fs": "2026-11-30",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -973,7 +973,7 @@
 "title": "Accounting Intern",
 "company": "Coinbase",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "seeded",
 "fh": "5048a3454953"
 },
@@ -1054,7 +1054,7 @@
 "title": "Product Manager Intern (2027) - Austin, TX",
 "company": "Cloudflare",
 "fs": "2026-10-29",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1089,7 +1089,7 @@
 "title": "2028 Investment Banking Summer Analyst, Enterprise Value Debt Advisory",
 "company": "William Blair",
 "fs": "2026-11-30",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1106,7 +1106,7 @@
 "title": "Product Operations Intern - Product Operations",
 "company": "Q2",
 "fs": "2026-10-16",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1124,7 +1124,7 @@
 "title": "Communications Intern",
 "company": "Skydio",
 "fs": "2026-12-16",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1208,7 +1208,7 @@
 "title": "2027 Investment Services Internship - PIPELINE",
 "company": "Point72",
 "fs": "2026-09-21",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1289,7 +1289,7 @@
 "title": "R&D Special Projects Engineer Intern",
 "company": "Austin Sensing Company",
 "fs": "2026-12-08",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1306,7 +1306,7 @@
 "title": "Product Manager Intern",
 "company": "Microsoft",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "seeded",
 "fh": "5048a3454953"
 },
@@ -1323,7 +1323,7 @@
 "title": "Deployments Operations Intern",
 "company": "Base Power",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1397,7 +1397,7 @@
 "title": "Market Data Product Management Intern",
 "company": "Tradeweb",
 "fs": "2026-09-25",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1414,7 +1414,7 @@
 "title": "Crypto Partnership Intern (Summer 2027)",
 "company": "Robinhood",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "seeded",
 "fh": "5048a3454953"
 },
@@ -1431,7 +1431,7 @@
 "title": "Global Markets Technical Summer Analyst Intern",
 "company": "Bank of Montreal",
 "fs": "2026-12-02",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1482,7 +1482,7 @@
 "title": "Product Management Intern",
 "company": "Akamai Technologies",
 "fs": "2026-12-16",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1499,7 +1499,7 @@
 "title": "Digital Product Management Intern",
 "company": "iHeartMedia",
 "fs": "2026-12-08",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1536,7 +1536,7 @@
 "title": "Quantitative Strats Analyst Intern - Americas - Investment Banking",
 "company": "Goldman Sachs",
 "fs": "2026-09-21",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1605,7 +1605,7 @@
 "title": "2028 Investment Banking Summer Analyst, Private Capital Markets",
 "company": "William Blair",
 "fs": "2026-11-30",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1722,7 +1722,7 @@
 "title": "Product Manager Co-op - DNA to Family History - Bridges",
 "company": "Ancestry",
 "fs": "2026-11-26",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1773,7 +1773,7 @@
 "title": "Web Marketing Intern - Digital Experience Analytics",
 "company": "Texas Instruments",
 "fs": "2026-11-26",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1790,7 +1790,7 @@
 "title": "Product Management Intern",
 "company": "iCapital Network",
 "fs": "2026-11-23",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1807,7 +1807,7 @@
 "title": "Product Management Intern",
 "company": "Arcesium",
 "fs": "2026-10-13",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1904,7 +1904,7 @@
 "title": "Finance and Strategy Intern (Summer 2027)",
 "company": "Robinhood",
 "fs": "2026-12-02",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1922,7 +1922,7 @@
 "title": "Associate Delivery Consultant Intern - AWS Professional Services",
 "company": "Amazon",
 "fs": "2026-10-23",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -1956,7 +1956,7 @@
 "title": "Product Management Intern",
 "company": "OneEthos",
 "fs": "2026-10-29",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2008,7 +2008,7 @@
 "title": "Marketing Events Intern",
 "company": "Crusoe",
 "fs": "2026-12-04",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2075,7 +2075,7 @@
 "title": "Product Manager Intern (2027) - London, UK",
 "company": "Cloudflare",
 "fs": "2026-10-29",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2092,7 +2092,7 @@
 "title": "Product Manager Intern 2027 (USA)",
 "company": "Pinterest",
 "fs": "2026-12-12",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2124,7 +2124,7 @@
 "title": "Product Management Intern",
 "company": "Skyworks",
 "fs": "2026-12-08",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2241,7 +2241,7 @@
 "title": "Product Management Intern - Summer 2027",
 "company": "Medline",
 "fs": "2026-11-23",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2273,7 +2273,7 @@
 "title": "2028 Summer Analyst Intern | PFA",
 "company": "Lincoln International",
 "fs": "2026-11-03",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2574,7 +2574,7 @@
 "title": "Summer 2027 Intern - Finance Operations Associate",
 "company": "Salesforce",
 "fs": "2026-09-21",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2642,7 +2642,7 @@
 "title": "LionTree - 2028 US Advisory Summer Analyst - SF",
 "company": "LionTree",
 "fs": "2026-10-12",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2659,7 +2659,7 @@
 "title": "Quantitative Development & Strategy Intern",
 "company": "Akuna Capital",
 "fs": "2026-11-17",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2693,7 +2693,7 @@
 "title": "2028 Investment Banking Summer Analyst, Financial Sponsors Group",
 "company": "William Blair",
 "fs": "2026-11-30",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2779,7 +2779,7 @@
 "title": "Working in Technology (WiT) - Agentic AI Development - Summer 2027",
 "company": "William Blair",
 "fs": "2026-11-04",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2802,7 +2802,7 @@
 "title": "Summer Associate Intern - Corporate Finance - Quantitative Finance and Economics",
 "company": "Ernst & Young",
 "fs": "2026-10-23",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2819,7 +2819,7 @@
 "title": "Sales Intern",
 "company": "Base Power",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "seeded",
 "fh": "5048a3454953"
 },
@@ -2854,7 +2854,7 @@
 "title": "Sales Analytics Intern 2027 (USA)",
 "company": "Pinterest",
 "fs": "2026-11-13",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2872,6 +2872,23 @@
 "company": "Invesco",
 "fs": "2026-10-26",
 "ls": "2026-11-11",
+"st": "emailed",
+"fh": "5048a3454953"
+},
+"804552faf1779595": {
+"c": "equitable",
+"t": "marketing insights and analytics intern",
+"s": "summer-2027",
+"l": [
+"new york"
+],
+"u": [
+"equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000jz"
+],
+"title": "Marketing Insights & Analytics Intern",
+"company": "Equitable Holdings",
+"fs": "2026-12-17",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2937,7 +2954,7 @@
 "title": "Finance Data Analyst Intern",
 "company": "Eulerity",
 "fs": "2026-11-04",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -2954,7 +2971,7 @@
 "title": "Product Manager Intern",
 "company": "Businessolver",
 "fs": "2026-10-23",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3039,7 +3056,7 @@
 "title": "Product Management Intern - Festiverse - College Associate",
 "company": "Live Nation Entertainment",
 "fs": "2026-12-08",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3125,7 +3142,7 @@
 "title": "Product Owner Intern - Product Management",
 "company": "AspenTech",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3159,7 +3176,7 @@
 "title": "2028 Point72 Academy Investment Analyst Summer Internship Program - US",
 "company": "Point72",
 "fs": "2026-10-19",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3194,7 +3211,7 @@
 "title": "Product Manager Intern",
 "company": "Docusign",
 "fs": "2026-11-09",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3226,7 +3243,7 @@
 "title": "Product Manager Intern (2027) - Lisbon, PT",
 "company": "Cloudflare",
 "fs": "2026-10-29",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3429,7 +3446,7 @@
 "title": "Pre-Investments Technology Intern",
 "company": "iCapital Network",
 "fs": "2026-12-04",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3464,7 +3481,7 @@
 "title": "Strategy and Product",
 "company": "Jane Street",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3582,7 +3599,7 @@
 "title": "Technology Product Analyst Intern",
 "company": "Copart",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "seeded",
 "fh": "5048a3454953"
 },
@@ -3599,7 +3616,7 @@
 "title": "Corporate Finance Intern (Summer 2027)",
 "company": "Robinhood",
 "fs": "2026-11-16",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3616,7 +3633,7 @@
 "title": "Growth Intern",
 "company": "Base Power",
 "fs": "2026-09-21",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3739,7 +3756,7 @@
 "title": "Corporate Treasury Operations Intern (Summer 2027)",
 "company": "Robinhood",
 "fs": "2026-12-02",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3775,7 +3792,7 @@
 "title": "Capital Markets Intern (Summer 2027)",
 "company": "Robinhood",
 "fs": "2026-12-02",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3900,7 +3917,7 @@
 "title": "Technology Operations Intern",
 "company": "Arcesium",
 "fs": "2026-11-12",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3917,7 +3934,7 @@
 "title": "2027 Business Analytics Intern",
 "company": "Schonfeld",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "seeded",
 "fh": "5048a3454953"
 },
@@ -3934,7 +3951,7 @@
 "title": "Account Development Representative II - Phoenix",
 "company": "Samsara",
 "fs": "2026-10-29",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -3951,7 +3968,7 @@
 "title": "Rates and OTC Products Internship - Summer 2027",
 "company": "CME Group",
 "fs": "2026-12-12",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -4020,7 +4037,7 @@
 "title": "Risk Strategy Intern",
 "company": "Ramp",
 "fs": "2026-11-13",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -4038,7 +4055,7 @@
 "title": "Commodities Trading Summer Analyst Intern",
 "company": "Castleton Commodities International",
 "fs": "2026-11-13",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -4081,7 +4098,7 @@
 "title": "Data Analytics Developer Intern - Consulting Practice",
 "company": "Crowe",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "seeded",
 "fh": "5048a3454953"
 },
@@ -4117,7 +4134,7 @@
 "title": "Software Product Management Intern",
 "company": "SageSure",
 "fs": "2026-10-12",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -4134,7 +4151,7 @@
 "title": "Technical Product Manager Intern",
 "company": "Oscar Health",
 "fs": "2026-12-16",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -4168,7 +4185,7 @@
 "title": "Technical Business Analyst Co-op",
 "company": "Susquehanna International Group",
 "fs": "2026-10-19",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -4307,7 +4324,7 @@
 "title": "Product Marketing Intern",
 "company": "Tiffany & Co.",
 "fs": "2026-12-15",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -4345,7 +4362,7 @@
 "title": "2028 Summer Analyst Intern | CAG",
 "company": "Lincoln International",
 "fs": "2026-11-03",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -4411,7 +4428,7 @@
 "title": "Marketing Analyst Intern",
 "company": "Parkdepot",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "seeded",
 "fh": "5048a3454953"
 },
@@ -4428,7 +4445,7 @@
 "title": "Product Management Intern",
 "company": "Uber",
 "fs": "2026-11-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -4462,7 +4479,7 @@
 "title": "Crypto Compliance Intern (Summer 2027)",
 "company": "Robinhood",
 "fs": "2026-12-02",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -4549,7 +4566,7 @@
 "title": "Financial Analyst Intern (Summer 2027)",
 "company": "Robinhood",
 "fs": "2026-12-02",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -4566,7 +4583,7 @@
 "title": "Associate Product Management Intern",
 "company": "ROCKWOOL Group",
 "fs": "2026-10-19",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -4583,7 +4600,7 @@
 "title": "Product Operations Intern",
 "company": "Bask Health",
 "fs": "2026-11-11",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -4617,7 +4634,7 @@
 "title": "Product Management Intern - Card Tech",
 "company": "Fanatics",
 "fs": "2026-11-24",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -4755,7 +4772,7 @@
 "title": "Summer Analyst Intern - Engineering",
 "company": "Goldman Sachs",
 "fs": "2026-09-21",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -4802,7 +4819,7 @@
 "title": "Strategy Research Intern",
 "company": "Dimensional Fund Advisors",
 "fs": "2026-11-30",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -4836,7 +4853,7 @@
 "title": "Product Manager Intern - Tax - Other Tax",
 "company": "Ernst & Young",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "seeded",
 "fh": "5048a3454953"
 },
@@ -4887,7 +4904,7 @@
 "title": "Summer Analyst Intern - Americas - Investment Banking Quantitative Strats",
 "company": "Goldman Sachs",
 "fs": "2026-09-25",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -5025,7 +5042,7 @@
 "title": "Web Marketing Intern - Front-end Developer",
 "company": "Texas Instruments",
 "fs": "2026-10-28",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -5042,7 +5059,7 @@
 "title": "Product Management Intern",
 "company": "Bask Health",
 "fs": "2026-11-11",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -5112,7 +5129,7 @@
 "title": "Product Management Intern",
 "company": "UL Solutions",
 "fs": "2026-09-30",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -5129,7 +5146,7 @@
 "title": "Product Operations Project Intern - Search Model Data",
 "company": "TikTok",
 "fs": "2026-12-10",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -5178,7 +5195,7 @@
 "title": "Product Manager Intern",
 "company": "Megger",
 "fs": "2026-11-23",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -5265,6 +5282,51 @@
 "st": "emailed",
 "fh": "5048a3454953"
 },
+"d9d9771b0655b853": {
+"c": "qualcomm",
+"t": "product management intern",
+"s": "summer-2027",
+"l": [
+"austin",
+"boulder",
+"boxborough",
+"bridgewater",
+"chandler",
+"irvine",
+"louisville",
+"new york",
+"raleigh",
+"san diego",
+"santa clara",
+"seattle"
+],
+"u": [
+"qualcomm.eightfold.ai/careers/job/446720741706"
+],
+"title": "Product Management Intern",
+"company": "Qualcomm",
+"fs": "2026-12-17",
+"ls": "2026-12-17",
+"st": "emailed",
+"fh": "5048a3454953"
+},
+"d9deb8ac716c0ef8": {
+"c": "nvidia",
+"t": "technical marketing engineer intern",
+"s": "summer-2027",
+"l": [
+"country:US"
+],
+"u": [
+"nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/technical-marketing-engineering-intern--openshell-for-robotics-on-jetson---summer-2027_jr2031938"
+],
+"title": "Technical Marketing Engineer Intern",
+"company": "NVIDIA",
+"fs": "2026-12-17",
+"ls": "2026-12-17",
+"st": "emailed",
+"fh": "5048a3454953"
+},
 "daa2fedd6f5f8a86": {
 "c": "adobe",
 "t": "intern product manager adobe com ai acquisition growth",
@@ -5296,7 +5358,7 @@
 "title": "AI Healthcare Operations Intern",
 "company": "CareSource",
 "fs": "2026-12-16",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -5407,7 +5469,7 @@
 "title": "Finance Operations Intern",
 "company": "Coinbase",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -5442,7 +5504,7 @@
 "title": "Associate Product Manager Intern",
 "company": "Coinbase",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -5459,7 +5521,7 @@
 "title": "Accounting Intern",
 "company": "Base Power",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -5508,7 +5570,7 @@
 "title": "Technical Product Management Intern - ADX",
 "company": "Addepar",
 "fs": "2026-11-16",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -5628,7 +5690,7 @@
 "title": "Summer Analyst Intern",
 "company": "Goldman Sachs",
 "fs": "2026-09-21",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -5667,7 +5729,7 @@
 "title": "2028 Summer Analyst Intern | M&A",
 "company": "Lincoln International",
 "fs": "2026-11-03",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -5701,7 +5763,7 @@
 "title": "Product Management Intern - Global Merchant & Network Services",
 "company": "American Express",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "seeded",
 "fh": "5048a3454953"
 },
@@ -5864,7 +5926,7 @@
 "title": "2028 Investment Banking Summer Analyst, Equity Capital Markets",
 "company": "William Blair",
 "fs": "2026-11-30",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -5881,7 +5943,7 @@
 "title": "Product Marketing Engineer Intern - Marketing",
 "company": "Texas Instruments",
 "fs": "2026-11-11",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -5947,7 +6009,7 @@
 "title": "Product Operations Engineer Intern",
 "company": "Happyrobot",
 "fs": "2026-10-08",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -5981,7 +6043,7 @@
 "title": "Organic Social Content Intern",
 "company": "Base Power",
 "fs": "2026-10-29",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -6036,7 +6098,7 @@
 "title": "Investment Analyst Intern, Point72 Academy",
 "company": "Point72",
 "fs": "2026-09-18",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -6054,7 +6116,7 @@
 "title": "Product Management Intern - Digital Product",
 "company": "General Motors",
 "fs": "2026-09-21",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
@@ -6105,7 +6167,7 @@
 "title": "Risk & Analytics Enterprise Risk Consulting Intern",
 "company": "WTW",
 "fs": "2026-10-19",
-"ls": "2026-12-16",
+"ls": "2026-12-17",
 "st": "emailed",
 "fh": "5048a3454953"
 },
